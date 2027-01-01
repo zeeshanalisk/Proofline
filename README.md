@@ -73,7 +73,7 @@ Open the local Streamlit URL. Click **Load sample workspace** to explore synthet
 
 The official event resource documents `npx @iqidis/blackboard-mcp`; Proofline uses `npx -y @iqidis/blackboard-mcp` so the non-interactive Streamlit process can confirm npm's install prompt. Proofline also sets npm's `ignore-scripts=true`, uses isolated npm configuration/cache paths and does not forward API-key environment variables. If the package cannot run with install scripts disabled, do not switch that safeguard off blindly: review the upstream install process and run a locally audited build instead. No API key is required for the Blackboard MCP tools.
 
-## Suggested live demonstration flow
+## Suggested Irys Stateful Swarms workflow
 
 Use the connected server's live schema to:
 
@@ -83,7 +83,7 @@ Use the connected server's live schema to:
 4. Run `bb_check` to examine the board's consistency/convergence state.
 5. Generate a handoff with `bb_packet` and an interactive export with `bb_export`.
 
-These names describe the current six-tool upstream guide. If the server advertises a different manifest, follow its actual list and schemas instead. Capture the real outputs in your demo; do not use mock results as evidence of live integration.
+These names describe the current six-tool upstream guide. If the server advertises a different manifest, follow its actual list and schemas instead. Irys repository and project are MIT-licensed. Proofline is a separate MIT-licensed companion; no Irys source files are copied into this repository. Irys marks and project names belong to their respective owners.
 
 ## Security and privacy
 
